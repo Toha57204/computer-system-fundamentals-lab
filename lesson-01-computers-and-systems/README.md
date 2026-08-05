@@ -1,4 +1,3 @@
-lesson-01-computers-and-systems/README.md
 
 # Lesson 1: Computers and Systems
 
